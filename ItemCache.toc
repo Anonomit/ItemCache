@@ -1,9 +1,9 @@
-## Interface:         50500
-## Interface-Mists:   50500
+## Interface:         50503
+## Interface-Mists:   50503
 ## Interface-Cata:    40402
-## Interface-Classic: 11507
+## Interface-Classic: 11508
 
-## Version: 1.9.3
+## Version: 1.9.4
 ## Author: Anonomit
 
 ## X-Curse-Project-ID: 591277
