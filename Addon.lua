@@ -56,7 +56,7 @@ function Addon:OnInitialize()
 end
 
 function Addon:OnEnable()
-  self.version = self.SemVer(GetAddOnMetadata(ADDON_NAME, "Version"))
+  self.version = self.SemVer(C_AddOns.GetAddOnMetadata(ADDON_NAME, "Version"))
   self:InitDB()
   self:InitProfile()
   self:GetDB().RegisterCallback(self, "OnProfileChanged", "InitProfile")
