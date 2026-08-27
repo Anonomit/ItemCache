@@ -3,21 +3,31 @@
 ## Interface-Cata:    40402
 ## Interface-TBC:     20505
 ## Interface-Classic: 11508
-
 ## Version: 1.9.7
-## Author: Anonomit
 
 ## X-Curse-Project-ID: 591277
 ## X-Wago-ID: RqGZgQNd
 
+## Category: Libraries
+## Category-deDE: Bibliotheken
+## Category-esES: Bibliotecas
+## Category-esMX: Bibliotecas
+## Category-frFR: Bibliothèques
+## Category-itIT: Librerie
+## Category-koKR: 라이브러리
+## Category-ptBR: Bibliotecas
+## Category-ruRU: Библиотеки
+## Category-zhCN: 函数库
+## Category-zhTW: 函式庫
+
 ## Title: ItemCache
 ## Notes: Caches item data returned by GetItemInfo() and more. Can be run standalone to store data between sessions, or can be embedded as a library.
+## IconTexture: Interface\AddOns\ItemCache\Assets\Textures\Addon Image.png
+## Author: Anonomit
 
 ## SavedVariables: ItemCacheDB, ItemCacheStorage
 
-## X-Embeds: LibStub, Ace3
-
+## X-Embeds: LibStub, Ace3, SemVer
 
 _addon.xml
-
 
