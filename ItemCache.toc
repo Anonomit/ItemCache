@@ -1,10 +1,11 @@
-## Interface:         50504
+## Interface:         16001
+## Interface-Forever: 16001
 ## Interface-Mists:   50504
 ## Interface-Cata:    40402
 ## Interface-TBC:     20506
-## Interface-Classic: 11508
+## Interface-Classic: 11509
 
-## Version: 1.9.8
+## Version: 1.9.9
 
 ## X-Curse-Project-ID: 591277
 ## X-Wago-ID: RqGZgQNd
