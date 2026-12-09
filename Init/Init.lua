@@ -1271,7 +1271,7 @@ do
   Addon.MY_FACTION = UnitFactionGroup"player"
   
   
-  Addon.MAX_LEVEL = MAX_PLAYER_LEVEL_TABLE[GetExpansionLevel()] or 200
+  Addon.MAX_LEVEL = MAX_PLAYER_LEVEL_TABLE and MAX_PLAYER_LEVEL_TABLE[GetExpansionLevel()] or 60
   Addon.MY_LEVEL = UnitLevel"player"
   Addon:RegisterEventCallback("PLAYER_LEVEL_UP", function(self, event, level) self.MY_LEVEL = UnitLevel"player" end)
   
