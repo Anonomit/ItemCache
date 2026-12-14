@@ -5,7 +5,7 @@
 ## Interface-TBC:     20506
 ## Interface-Classic: 11509
 
-## Version: 1.9.9
+## Version: 1.9.10
 
 ## X-Curse-Project-ID: 591277
 ## X-Wago-ID: RqGZgQNd
